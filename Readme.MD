@@ -6,7 +6,7 @@ Backend REST API built with **FastAPI**, **PostgreSQL**, **SQLAlchemy 2.0 (Async
 
 1. **Clone the repository and create a virtual environment:**
    ```bash
-   git clone <repo_url>
+   git clone https://github.com/naima-shaikh/Corporate-Event-Mangement-FastAPI.git
    cd Corporate-Event-Mangement-FastAPI 
    python -m venv .venv
    source .venv/bin/activate  # On Windows: .venv\Scripts\activate
