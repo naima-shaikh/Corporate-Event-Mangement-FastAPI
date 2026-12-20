@@ -2,7 +2,7 @@
 
 Backend REST API built with **FastAPI**, **PostgreSQL**, **SQLAlchemy 2.0 (Async)**, **Pydantic v2**, and **JWT**.
 
-## Setup & Installation
+## Setup & Installation 
 
 1. **Clone the repository and create a virtual environment:**
    ```bash
