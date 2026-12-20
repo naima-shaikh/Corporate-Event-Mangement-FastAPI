@@ -6,8 +6,8 @@ Backend REST API built with **FastAPI**, **PostgreSQL**, **SQLAlchemy 2.0 (Async
 
 1. **Clone the repository and create a virtual environment:**
    ```bash
-   git clone <your-repo-url>
-   cd acme-event-management-api
+   git clone <repo_url>
+   cd Corporate-Event-Mangement-FastAPI 
    python -m venv .venv
    source .venv/bin/activate  # On Windows: .venv\Scripts\activate
    ```
@@ -19,8 +19,8 @@ Backend REST API built with **FastAPI**, **PostgreSQL**, **SQLAlchemy 2.0 (Async
 
 3. **Configure environment variables:**
    ```bash
-   export DATABASE_URL="postgresql+asyncpg://postgres:postgres@localhost:5432/acme_events_db"
-   export JWT_SECRET_KEY="$(openssl rand -hex 32)"
+   $env: DATABASE_URL="postgresql+asyncpg://postgres:postgres@localhost:5432/acme_events_db"
+   $env  JWT_SECRET_KEY="$(openssl rand -hex 32)"
    ```
 
 4. **Run the server:**
